@@ -1,5 +1,11 @@
 {
   "versions": {
+    "v0.16.54": {
+      "upstream_digest": "sha256:d2d526f85f6dfd0f856dccdb222fe18ef467884e0ec17d04e2852697128d8f4e",
+      "wrapper_revision": "db24d300f031",
+      "image_digest": "sha256:fe8bbbe1d515685f0bc8401e3f5a26af2c6e3f9fcf896123aabab825dc0d4774",
+      "built_at": "2026-11-29T07:20:28+00:00"
+    },
     "v0.16.53": {
       "upstream_digest": "sha256:7a306ace8b2d84bfdb0975268bedadd99b0ba16184917a7ffd4b5c5f700decf9",
       "wrapper_revision": "db24d300f031",
