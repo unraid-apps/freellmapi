@@ -1,5 +1,23 @@
 {
   "versions": {
+    "v0.16.60": {
+      "upstream_digest": "sha256:cb2e1c6af822871d2f5b78ec0fdc3a9dee7b491f57ff400482d49a26eefd8ba6",
+      "wrapper_revision": "db24d300f031",
+      "image_digest": "sha256:05c26df6d49c62a9fc582337585495873fa22ec3c8a746fb59b2ad28cc511c64",
+      "built_at": "2026-12-03T07:10:24+00:00"
+    },
+    "v0.16.59": {
+      "upstream_digest": "sha256:4ab9b7a73a15def6bd23f603a17fde208e6d7baa47b6dea989b7ddca6220d1d2",
+      "wrapper_revision": "db24d300f031",
+      "image_digest": "sha256:3b0ad209d517d58ed9e60b5541dcdb2e7bc48961bb6cf5e36c280d9826688d4b",
+      "built_at": "2026-12-03T07:09:51+00:00"
+    },
+    "v0.16.58": {
+      "upstream_digest": "sha256:593b65c94d7a50d25d8f0fc385c65a5cd28fd732e98d6d01d73d3f31c6c8d9a2",
+      "wrapper_revision": "db24d300f031",
+      "image_digest": "sha256:f4cc41ce251ca47477b682960251693009a6fde5da901ec8b5122f23789e9d04",
+      "built_at": "2026-12-03T07:08:55+00:00"
+    },
     "v0.16.57": {
       "upstream_digest": "sha256:c548fe63f4164d18da98833b46938fb228e98871081799f1816fa938f38a46dc",
       "wrapper_revision": "db24d300f031",
