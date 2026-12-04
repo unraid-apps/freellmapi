@@ -1,5 +1,17 @@
 {
   "versions": {
+    "v0.16.62": {
+      "upstream_digest": "sha256:ccbe587c7bc1d2aec702fcc4af7b7441af1770e0e1820b76a4fe2d7e49f3d512",
+      "wrapper_revision": "db24d300f031",
+      "image_digest": "sha256:63f569ea037017bf7779a3d058e99f1544b6b2de1406c9ee87a4792fb6301125",
+      "built_at": "2026-12-04T07:54:45+00:00"
+    },
+    "v0.16.61": {
+      "upstream_digest": "sha256:081bfc2e54585028c2753ab18f9cacdd36a5c653a58c2a66357ad12e22dd434e",
+      "wrapper_revision": "db24d300f031",
+      "image_digest": "sha256:a7613a9176b4ddabc60696a6c6b2a00f8ea695b93a4a779cb261efcb19acda7d",
+      "built_at": "2026-12-04T07:53:49+00:00"
+    },
     "v0.16.60": {
       "upstream_digest": "sha256:cb2e1c6af822871d2f5b78ec0fdc3a9dee7b491f57ff400482d49a26eefd8ba6",
       "wrapper_revision": "db24d300f031",
