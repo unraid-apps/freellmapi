@@ -5,6 +5,7 @@ Maintained automatically by the sync workflow; the newest entry also carries the
 
 | Tag | Built (UTC) | Upstream release | Wrapper rev | Upstream digest |
 | --- | --- | --- | --- | --- |
+| `v0.16.82` | 2026-12-22T23:01:28+00:00 | [notes](https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.82) | `db24d300f031` | `sha256:02f75ccd1fd0…` |
 | `v0.16.81` | 2026-12-22T13:56:25+00:00 | [notes](https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.81) | `db24d300f031` | `sha256:84fdd03add4a…` |
 | `v0.16.80` | 2026-12-21T15:06:01+00:00 | [notes](https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.80) | `db24d300f031` | `sha256:4977657e95c6…` |
 | `v0.16.79` | 2026-12-20T12:07:10+00:00 | [notes](https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.79) | `db24d300f031` | `sha256:29ef249e26b2…` |
